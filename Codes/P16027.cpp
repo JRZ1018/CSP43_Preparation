@@ -4,7 +4,7 @@
 #include<set>
 using namespace std;
 
-int main(){
+int main(){     //通过17/20个测试样例
     int n;
     cin>>n;
     vector<int> a(n),pvec;
